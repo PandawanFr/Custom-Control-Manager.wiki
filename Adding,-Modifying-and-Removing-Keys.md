@@ -28,3 +28,14 @@ This will automatically modify the key with those parameters and will be automat
 `CustomControls.ChangeKey("Fire", "Return", "Space");`
 
 (Note that the 2 and 3 have to follow the [KeyCode names](http://docs.unity3d.com/ScriptReference/KeyCode.html))
+
+# Remove Key
+
+If you want to remove an existing key, you can easily call the RemoveKey method.
+This will automatically remove the key with those parameters and will be automatically applied.
+
+### Parameters
+1. Key Name, string, the name of the key that you want to delete.
+
+### Example
+`CustomControls.RemoveKey("Fire");`
